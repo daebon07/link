@@ -5,50 +5,123 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyek Lab Network & Cyber Security</title>
     <style>
+        /* --- CSS GAYA UTAMA --- */
         body {
-            font-family: sans-serif;
-            background-color: #051025; /* Latar belakang gelap sesuai tema poster */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #051025; /* Latar belakang gelap cyber */
+            background-image: linear-gradient(to bottom, #051025, #000000);
             color: white;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
         }
         .container {
             text-align: center;
-            padding: 20px;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.05); /* Latar belakang transparan halus */
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 255, 0.2);
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+            max-width: 500px;
+            width: 100%;
         }
-        h1 { color: #00ffff; /* Warna Cyan Neon */ }
+        h1 {
+            color: #00ffff; /* Warna Cyan Neon */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+        p.intro { color: #ccc; margin-bottom: 30px; }
+
+        /* --- CSS TOMBOL LINK --- */
         .btn {
             display: block;
-            width: 200px;
+            width: 100%;
+            max-width: 250px;
             padding: 15px;
-            margin: 20px auto;
+            margin: 15px auto;
             text-decoration: none;
             color: white;
             font-weight: bold;
-            border-radius: 8px;
-            transition: transform 0.2s;
+            border-radius: 50px; /* Membuat tombol bulat */
+            transition: all 0.3s ease;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        .btn:hover { transform: scale(1.05); }
-        .btn-github { background-color: #333; border: 2px solid #ffffff; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+        
+        /* Warna spesifik per tombol */
+        .btn-github { background-color: #24292e; border: 2px solid #ffffff; }
+        .btn-github:hover { background-color: #ffffff; color: #24292e; }
+        
         .btn-figma { background-color: #F24E1E; border: 2px solid #A259FF; }
+        .btn-figma:hover { background: linear-gradient(45deg, #F24E1E, #A259FF); border-color: white;}
+
+        /* --- TOMBOL BARU (Tambahan Link 3) --- */
+        .btn-lainnya { background-color: #0056b3; border: 2px solid #00c6ff; }
+        .btn-lainnya:hover { background-color: #00c6ff; color: #051025; }
+
+        /* --- CSS PROFIL PENGEMBANG (Bagian Baru) --- */
+        .profile-box {
+            margin-top: 40px;
+            padding: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            font-size: 14px;
+            color: #aaa;
+        }
+        .profile-box h3 {
+            color: #A259FF; /* Warna Ungu Neon */
+            margin-bottom: 15px;
+        }
+        .dev-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .dev-list li { margin-bottom: 8px; }
+        .dev-name { color: white; font-weight: bold; }
+
     </style>
 </head>
 <body>
+
     <div class="container">
         <h1>Akses File Proyek Lab NCS</h1>
-        <p>Silakan pilih link di bawah ini:</p>
+        <p class="intro">Silakan pilih link di bawah ini untuk melihat resource proyek:</p>
 
         <a href="https://github.com/ibnuzzi/PBL_LAB_NCS_TI-2A" class="btn btn-github" target="_blank">
-            Buka Repository GitHub
+            <span style="margin-right: 10px;">🔗</span> Buka Repository GitHub
         </a>
 
         <a href="https://www.figma.com/design/UdjtIAdvGfdTxjHV2bZABP/laboix-files?node-id=0-1&m=dev&t=xKpDgthuXjMnUsYa-1" class="btn btn-figma" target="_blank">
-            Buka Desain Figma
+            <span style="margin-right: 10px;">🔗</span> Buka Desain Figma Untuk Halaman Guest
         </a>
+
+        <a href="https://www.figma.com/design/o2ZPtg3CDoksKkoCdRilUH/Untitled?node-id=0-1&t=7d7ANOFfXh18G1T9-1" class="btn btn-lainnya" target="_blank">
+            <span style="margin-right: 10px;">🔗</span> Buka Desain Figma Untuk Halaman Admin
+        </a>
+        </div>
+
+
+    <div class="profile-box">
+        <h3>Profil Pengembang Halaman Web</h3>
+        <p>Web Laboratorium NCS Dikembangkan Oleh :</p>
+        <ul class="dev-list">
+            <li>👨‍💻 <span class="dev-name">Muhammad Ibnu Zauzi</span> - NIM. 244107020016</li>
+            <li>👨‍💻 <span class="dev-name">Athaulla Hafizh</span> - NIM. 244107020030</li>
+            <li>👨‍💻 <span class="dev-name">Linda Octaviani</span> - NIM. 244107020002</li>
+            <li>👨‍💻 <span class="dev-name">Muhammad Shabran</span> - NIM. 244107020112</li>
+            <li>👨‍💻 <span class="dev-name">Rakagali Resda Krisandi Putra</span> - NIM. 244107020136</li>
+            </ul>
     </div>
-</body>
+    </body>
 </html>
